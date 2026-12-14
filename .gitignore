@@ -1,0 +1,37 @@
+# Dependencies and generated files
+node_modules/
+.pnpm-store/
+.vite/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# OS, editors and logs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.local
+*.command
+
+# Private project records and browser tooling
+work/
+tmp/
+portfolio-evidence/
+v0.1-baseline/
+v*-validation/
+playwright-report/
+test-results/
+*.tar.gz
+*.bak
